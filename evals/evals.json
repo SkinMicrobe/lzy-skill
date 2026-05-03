@@ -1,0 +1,23 @@
+{
+  "skill_name": "gene-viz-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我上传了一个基因表达矩阵文件expression_matrix.csv，想生成可视化代码",
+      "expected_output": "生成热图可视化R脚本",
+      "files": ["evals/expression_matrix.csv"]
+    },
+    {
+      "id": 2,
+      "prompt": "这是我的差异分析结果文件DE_results.csv帮我生成火山图代码",
+      "expected_output": "生成火山图可视化R脚本",
+      "files": ["evals/DE_results.csv"]
+    },
+    {
+      "id": 3,
+      "prompt": "我有单细胞数据scRNA_counts.csv，请帮我生成降维可视化代码",
+      "expected_output": "生成PCA/UMAP降维可视化R脚本",
+      "files": ["evals/scRNA_counts.csv"]
+    }
+  ]
+}
